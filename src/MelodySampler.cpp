@@ -3,6 +3,7 @@
 #include "ClipboardPath.hpp"
 #include <osdialog.h>
 #include <algorithm>
+#include <array>
 #include <cmath>
 
 struct MelodySampler : Module {
@@ -78,7 +79,7 @@ struct MelodySampler : Module {
 
 	struct SlotState {
 		std::shared_ptr<SampleBuffer> buffer;
-		std::array<Voice, MAX_VOICES> voices;
+		Voice voices[MAX_VOICES];
 		int nextVoice = 0;
 		dsp::SchmittTrigger gateTrigger;
 		float lastGateV = 0.f;

@@ -15,7 +15,9 @@ endif
 
 # Add .cpp files to the build
 SOURCES += $(wildcard src/*.cpp)
+ifdef ARCH_MAC
 SOURCES += $(wildcard src/*.mm)
+endif
 
 # Add files to the ZIP package when running `make dist`
 # The compiled plugin and "plugin.json" are automatically added.
