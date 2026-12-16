@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142.24mm" height="128.5mm" viewBox="0 0 142.24 128.5">
+  <rect width="142.24" height="128.5" fill="#202226"/>
+  <rect x="0.5" y="0.5" width="141.24" height="127.5" fill="none" stroke="#666" stroke-width="0.5"/>
+  <text x="71.12" y="7" font-family="Arial, sans-serif" font-size="5" fill="#f0f0f0" text-anchor="middle">DRUM SAMPLER</text>
+  <text x="5" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">TRIG</text>
+  <text x="12" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">V/OCT</text>
+  <text x="19" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">STRCV</text>
+  <text x="26" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">ENDCV</text>
+  <text x="33" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">DECCV</text>
+  <text x="40" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">VOLCV</text>
+  <text x="47" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">MUTCV</text>
+  <text x="57" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">PITCH</text>
+  <text x="65" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">START</text>
+  <text x="73" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">END</text>
+  <text x="81" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">DECAY</text>
+  <text x="89" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">VOL</text>
+  <text x="97" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">MUTE</text>
+  <text x="104" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">REV</text>
+  <text x="112" y="13" font-family="Arial, sans-serif" font-size="1.6" fill="#bbb" text-anchor="middle">OUT</text>
+  <g font-family="Arial, sans-serif" font-size="1.8" fill="#aaa">
+    <text x="1.5" y="19">S1</text><text x="1.5" y="31.5">S2</text><text x="1.5" y="44">S3</text><text x="1.5" y="56.5">S4</text>
+    <text x="1.5" y="69">S5</text><text x="1.5" y="81.5">S6</text><text x="1.5" y="94">S7</text><text x="1.5" y="106.5">S8</text>
+  </g>
+  <text x="112" y="114" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">MIX</text>
+  <text x="71.12" y="125" font-family="Arial, sans-serif" font-size="2.0" fill="#888" text-anchor="middle">Warrior Audio Labs</text>
+</svg>

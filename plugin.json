@@ -1,0 +1,35 @@
+{
+  "slug": "WarriorAudioSamplers",
+  "name": "Warrior Audio Samplers",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "DrumSampler",
+      "name": "Drum Sampler",
+      "description": "8-slot drum sampler with per-slot triggers, pitch, and outputs.",
+      "tags": [
+        "Sampler",
+        "Drum"
+      ]
+    },
+    {
+      "slug": "MelodySampler",
+      "name": "Melody Sampler",
+      "description": "8-slot polyphonic melodic sampler with per-slot pitch/gate inputs.",
+      "tags": [
+        "Sampler",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
